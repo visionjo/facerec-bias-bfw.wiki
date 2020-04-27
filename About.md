@@ -12,8 +12,6 @@ subgroup-specific thresholds are optimal in terms of overall performance and bal
 
 Furthermore, we built and released the facial image dataset needed to address bias from this view of FR. Namely, *Bias Faces in the Wild* (BFW).
 
-<img src="docs/bfw-teaser-image.png" alt="teaser" width="600"/>
-
 # Uses
 * A unique publicly available dataset that can be used for training.
 * A dashboard employed to find bias in researcher's FR models.
