@@ -2,7 +2,7 @@ Welcome to the facerec-bias-bfw wiki!
 
 Table of Contents
 --------------------
-![BFW Logo](master/docs/bfw-logo.png)
+![](docs/images/bfw-logo.png)
 
 [Home](#home)
 First page.
