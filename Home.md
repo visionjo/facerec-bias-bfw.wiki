@@ -11,7 +11,7 @@ Motivations, uses, and goals.
 - [Installation](https://github.com/visionjo/facerec-bias-bfw/wiki/Installation)    
 Installing the repo/code.
 
-- [How to Use](#howto)
+- [How to Use](https://github.com/visionjo/facerec-bias-bfw/wiki/How-to-Use)
 Understanding the data and tools.
 
 - [FAQ: General](#general)
