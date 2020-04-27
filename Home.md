@@ -2,26 +2,26 @@ Welcome to the facerec-bias-bfw wiki!
 
 Table of Contents
 --------------------
-- [Home](#home)
+1. **[Home](#home)**
 
 First page.
 
-- [About](https://github.com/visionjo/facerec-bias-bfw/wiki/About)
+2. **[About](https://github.com/visionjo/facerec-bias-bfw/wiki/About)**
 
 Motivations, uses, and goals.
 
-- [Installation](https://github.com/visionjo/facerec-bias-bfw/wiki/Installation)    
+3. **[Installation](https://github.com/visionjo/facerec-bias-bfw/wiki/Installation)    **
 
 Installing the repo/code.
 
-- [How to Use](https://github.com/visionjo/facerec-bias-bfw/wiki/How-to-Use)
+4. **[How to Use](https://github.com/visionjo/facerec-bias-bfw/wiki/How-to-Use)**
 
 Understanding the data and tools.
 
-- [FAQ: General](https://github.com/visionjo/facerec-bias-bfw/wiki/FAQ:-General)
+5. **[FAQ: General](https://github.com/visionjo/facerec-bias-bfw/wiki/FAQ:-General)**
 
 Frequently asked questions answered surrounding the BFW.
 
-- [Resources](https://github.com/visionjo/facerec-bias-bfw/wiki/Resources)
+6. **[Resources](https://github.com/visionjo/facerec-bias-bfw/wiki/Resources)**
 
 External resources listed.
