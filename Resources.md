@@ -1,6 +1,6 @@
 ## Resources
 
-[The research paper:] (https://github.com/visionjo/BFW-Face-Bias-Paper/blob/6900ea205381c4979e24e801cf670dfe314bf936/latest-version.pdf "Research Paper")
+View our research paper [here](https://github.com/visionjo/BFW-Face-Bias-Paper/blob/6900ea205381c4979e24e801cf670dfe314bf936/latest-version.pdf "Research Paper")
 
 See https://github.com/visionjo/facerec-bias-bfw/blob/master/data/README.md for more on BFW.
 
