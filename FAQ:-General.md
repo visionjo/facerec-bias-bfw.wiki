@@ -1,5 +1,11 @@
-# What makes the BFW dataset unique?
+# What makes the BFW dataset unique? 
 This database of faces is diverse in gender and ethnicity and can help minimize bias in FR models using it. The database utilizes an equal representation of all ethnicities and gender- unlike any publicly available datasets. 
+
+#What other datasets are out there?
+Here are some related datasets:
+* http://www.whdeng.cn/RFW/index.html, (RFW)
+* https://www.ibm.com/blogs/research/2019/01/diversity-in-faces/ (DiF)
+* https://ieeexplore.ieee.org/document/8756625 (DemogPairs)
 
 # What is the breakdown for ethnicities?
 The four subgroups regarding ethnicity are: Asian, Black, Indian, and White. These subgroups are used to display how the bias differs between each combination of black males, black females, Asian males, and so forth. In the plots these ethnicities are represented by their first letters A = Asian, B = black, I = Indian, w = White.
