@@ -3,21 +3,16 @@ Welcome to the facerec-bias-bfw wiki!
 Table of Contents
 --------------------
 - [Home](#home)
+Home page.
+
 - [About](#about)
+Motivations, uses, and goals.
+
 - [Installation](#installation)    
+Installing the repo/code.
+
 - [How to Use](#howto)
+Understanding the data and tools.
+
 - [FAQ: General](#general)
-
-table of contents that you can put together yourself using links and headers in Markdown. 
-
-
-You can even add descriptions of each section
-
-
-Changing style rules
-
-Creating content
-
-Adjusting site configuration
-
-Possible uses
+General questions answered. External resources listed.
