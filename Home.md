@@ -15,4 +15,6 @@ Installing the repo/code.
 Understanding the data and tools.
 
 - [FAQ: General](https://github.com/visionjo/facerec-bias-bfw/wiki/FAQ:-General)
-General questions answered. External resources listed.
+General questions answered.
+
+- [Resources] External resources listed.
