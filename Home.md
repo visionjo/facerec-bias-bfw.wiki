@@ -3,7 +3,8 @@ Welcome to the facerec-bias-bfw wiki!
 Table of Contents
 --------------------
 - [Home](#home)
-Home page.
+
+First page.
 
 - [About](https://github.com/visionjo/facerec-bias-bfw/wiki/About)
 
