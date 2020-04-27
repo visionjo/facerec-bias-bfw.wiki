@@ -1,8 +1,9 @@
 Welcome to the facerec-bias-bfw wiki!
 
-The first page in a wiki, “Home” in this case, is often a table of contents that you can put together yourself using links and headers in Markdown. Having a table of contents will allow you to list your pages and organize them in sections together. You can even add descriptions of each section, images, and more -- same as you were able to do in the README.
+table of contents that you can put together yourself using links and headers in Markdown. 
 
-Adding additional pages
+You can even add descriptions of each section
+
 You can create entire pages dedicated to any subject you like. Depending on the scale and designed use of your wiki, these could take many forms.
 
 Building upon the README
