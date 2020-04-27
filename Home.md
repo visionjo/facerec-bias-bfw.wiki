@@ -1,13 +1,15 @@
 Welcome to the facerec-bias-bfw wiki!
 
 table of contents that you can put together yourself using links and headers in Markdown. 
+Home
+About
+FAQ: General
+How to Use
+Installation
 
 You can even add descriptions of each section
 
-You can create entire pages dedicated to any subject you like. Depending on the scale and designed use of your wiki, these could take many forms.
-
 Building upon the README
-To take a README even further with a wiki, you could create several pages explaining how to customize every element of the base code.
 
 Changing style rules
 
@@ -16,5 +18,3 @@ Creating content
 Adjusting site configuration
 
 Possible uses
-
-A lot of this is covered in the README, but documenting it in the wiki as well allows a multi-page format and greater detail.
