@@ -9,3 +9,13 @@ There are two genders represented male and female. These are indicated by the le
 
 # How do I use the Dashboard?
 The dashboard is a useful tool that allows users to import their own unique facial recognition dataset, and have it be assessed for bias present in their data. The dashboard will display the information in various plots, as well as generating a data summary table and allowing user edit of the yielded plots. 
+
+
+# What are the licenses?
+All source code is made available under a BSD 3-clause license. You can freely
+use and modify the code, without warranty, so long as you provide attribution
+to the authors. See `LICENSE.md` ([LICENSE](LICENSE.md)) for the full license text.
+
+The manuscript text is not open source. The authors reserve the rights to the
+article content, which is currently submitted for publication in the
+2020 IEEE Conference on AMFG.
