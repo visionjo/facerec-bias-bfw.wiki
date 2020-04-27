@@ -31,4 +31,4 @@ See [results/README.md](results/README.md) for summary of figures and results.
 
 See this Github repo: https://github.com/ddasgupta4/bfw-dash for more about the Dashboard tool. 
 
-Register and download via this [form](https://forms.office.com/Pages/ResponsePage.aspx?id=DQSIkWdsW0yxEjajBLZtrQAAAAAAAAAAAAMAAMDJhXxUMElHQ0tVSDFSNDZTMVBPSVpXMkxJTkY4Ny4u).
+Download the Balanced Faces in the Wild (BFW) Data via this [form](https://forms.office.com/Pages/ResponsePage.aspx?id=DQSIkWdsW0yxEjajBLZtrQAAAAAAAAAAAAMAAMDJhXxUMElHQ0tVSDFSNDZTMVBPSVpXMkxJTkY4Ny4u).
