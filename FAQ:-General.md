@@ -2,7 +2,7 @@
 - This database of faces is diverse in gender and ethnicity and can help minimize bias in FR models using it. 
 
 * What is the breakdown for ethnicities?
-- The four subgroups regarding ethnicity are: Asian, Black, Indian, and White. These subgroups are used to display how the bias differs between each combination of black males, black females, Asian males, and so forth. In the plots these ethnicities are represented by their first letters A = Asian, B = black, I = indian, w = White.
+- The four subgroups regarding ethnicity are: Asian, Black, Indian, and White. These subgroups are used to display how the bias differs between each combination of black males, black females, Asian males, and so forth. In the plots these ethnicities are represented by their first letters A = Asian, B = black, I = Indian, w = White.
 
 * What is the breakdown for genders?
 -There are two genders represented male and female. These are indicated by the letters M and F.
