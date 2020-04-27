@@ -6,3 +6,6 @@ The four subgroups regarding ethnicity are: Asian, Black, Indian, and White. The
 
 # What is the breakdown for genders?
 There are two genders represented male and female. These are indicated by the letters M and F.
+
+# How do I use the Dashboard?
+The dashboard is a useful tool that allows users to import their own unique facial recognition dataset, and have it be assessed for bias present in their data. The dashboard will display the information in various plots, as well as generating a data summary table and allowing user edit of the yielded plots. 
