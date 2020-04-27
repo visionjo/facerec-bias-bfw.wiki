@@ -2,12 +2,12 @@
 
 View our research paper [here](https://github.com/visionjo/BFW-Face-Bias-Paper/blob/6900ea205381c4979e24e801cf670dfe314bf936/latest-version.pdf "Research Paper")
 
-See https://github.com/visionjo/facerec-bias-bfw/blob/master/data/README.md for more on BFW.
+More on BFW [here](https://github.com/visionjo/facerec-bias-bfw/blob/master/data/README.md)
 
-See https://github.com/visionjo/facerec-bias-bfw/tree/master/code for more on 'facebias' package and experiments contained within.
+More on 'facebias' package and experiments [here](https://github.com/visionjo/facerec-bias-bfw/tree/master/code)
 
-See https://github.com/visionjo/facerec-bias-bfw/tree/master/results for summary of figures and results.
+Summary of figures and results [here](https://github.com/visionjo/facerec-bias-bfw/tree/master/results)
 
-See this Github repo: https://github.com/ddasgupta4/bfw-dash for more about the Dashboard tool. 
+This [Github repo](https://github.com/ddasgupta4/bfw-dash) has more information about our dashboard tool
 
 Download the Balanced Faces in the Wild (BFW) Data via this [form](https://forms.office.com/Pages/ResponsePage.aspx?id=DQSIkWdsW0yxEjajBLZtrQAAAAAAAAAAAAMAAMDJhXxUMElHQ0tVSDFSNDZTMVBPSVpXMkxJTkY4Ny4u).
