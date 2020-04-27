@@ -11,3 +11,5 @@ Summary of figures and results [here](https://github.com/visionjo/facerec-bias-b
 This [Github repo](https://github.com/ddasgupta4/bfw-dash) has more information about our dashboard tool
 
 Download the Balanced Faces in the Wild (BFW) Data via this [form](https://forms.office.com/Pages/ResponsePage.aspx?id=DQSIkWdsW0yxEjajBLZtrQAAAAAAAAAAAAMAAMDJhXxUMElHQ0tVSDFSNDZTMVBPSVpXMkxJTkY4Ny4u).
+
+View our Northeastern RISE 2020 poster [here](file:///C:/Users/rohan/Downloads/EECE2300-BIAS-RISE-2020-POSTER%20(1)%20(1).pdf)
