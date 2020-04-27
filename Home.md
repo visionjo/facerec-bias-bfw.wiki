@@ -8,7 +8,7 @@ Home page.
 - [About](https://github.com/visionjo/facerec-bias-bfw/wiki/About)
 Motivations, uses, and goals.
 
-- [Installation](#installation)    
+- [Installation](https://github.com/visionjo/facerec-bias-bfw/wiki/Installation)    
 Installing the repo/code.
 
 - [How to Use](#howto)
