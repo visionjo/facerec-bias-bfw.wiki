@@ -17,5 +17,5 @@ Understanding the data and tools.
 - [FAQ: General](https://github.com/visionjo/facerec-bias-bfw/wiki/FAQ:-General)
 General questions answered.
 
-- [Resources] (https://github.com/visionjo/facerec-bias-bfw/wiki/Resources)
+- [Resources](https://github.com/visionjo/facerec-bias-bfw/wiki/Resources)
 External resources listed.
