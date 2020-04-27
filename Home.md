@@ -5,7 +5,7 @@ Table of Contents
 - [Home](#home)
 Home page.
 
-- [About](#about)
+- [About](https://github.com/visionjo/facerec-bias-bfw/wiki/About)
 Motivations, uses, and goals.
 
 - [Installation](#installation)    
