@@ -1,7 +1,7 @@
 # What makes the BFW dataset unique? 
 This database of faces is diverse in gender and ethnicity and can help minimize bias in FR models using it. The database utilizes an equal representation of all ethnicities and gender- unlike any publicly available datasets. 
 
-#What other datasets are out there?
+# What other datasets are out there?
 Here are some related datasets:
 * http://www.whdeng.cn/RFW/index.html, (RFW)
 * https://www.ibm.com/blogs/research/2019/01/diversity-in-faces/ (DiF)
