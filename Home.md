@@ -1,6 +1,6 @@
 Welcome to the facerec-bias-bfw wiki!
 
-![Logo](https://github.com/visionjo/facerec-bias-bfw/tree/master/docs)
+![Logo](images/Logo)
 
 
 Table of Contents
