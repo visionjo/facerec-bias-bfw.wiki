@@ -22,6 +22,9 @@ All source code is made available under a BSD 3-clause license. You can freely
 use and modify the code, without warranty, so long as you provide attribution
 to the authors. See `LICENSE.md` ([LICENSE](LICENSE.md)) for the full license text.
 
+# What are biometrics?
+Biometrics deals with human body measurements and calculations. Regarding facial recognition, it has to do with the analysis of one's face. Other examples of biometrics in security include fingerprint scanning, retina scanners, and more security measures involving the unique features of the human body. 
+
 The manuscript text is not open source. The authors reserve the rights to the
 article content, which is currently submitted for publication in the
 2020 IEEE Conference on AMFG.
